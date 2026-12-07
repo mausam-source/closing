@@ -1,0 +1,47 @@
+Quarter,Property,Relationship Manager,Blocking Date,MoU Signed Date,MoU Date Source,Days Blocking to MoU,Note,MoU Date - Properties (Zoho sync),Match?
+JAS,1703 - G of Vicinia of Shapoorji Pallonji Vicinia - 400072,Mausam Mehta,2026-07-08,2026-07-18,AI-read (signed MoU no longer uploaded),10,,2026-07-18,Match
+JAS,1502 - C of Synchronicity - 400072,Mausam Mehta,2026-07-12,2026-08-06,AI-read (signed MoU no longer uploaded),25,,2026-08-06,Match
+JAS,102 - C of The Trees - Residential Phase 1 of Godrej - 400079,Avadhi Jain,2026-07-12,2026-07-12,Typed,0,,2026-08-03,MISMATCH (+22 days)
+JAS,802 - Tower B or Theopolis of Ekta Tripolis - 400104,Yamini Patel,2026-07-16,2026-07-21,AI-read (signed MoU no longer uploaded),5,,2026-07-21,Match
+JAS,1905 - E of Regent Hill of Hiranandani Gardens - 400076,Mausam Mehta,2026-07-16,2026-07-16,AI-read (signed MoU no longer uploaded),0,,2026-07-23,MISMATCH (+7 days)
+JAS,1003 - B of Aspen Garden - 400063,Lloyd Varghese,2026-07-25,2026-07-26,Typed,1,,2026-07-26,Match
+JAS,904 - E of Rainforest Residence of Kanakia Rainforest - 400059,Avadhi Jain,2026-07-26,2026-07-26,AI-read (signed MoU no longer uploaded),0,,2026-08-06,MISMATCH (+11 days)
+JAS,4004 - C - Iris of Runwal Bliss - 400042,Alaukik Agarwal,2026-07-27,2026-07-27,AI-read,0,,2026-08-06,MISMATCH (+10 days)
+JAS,902 - B of Satellite Tower - 400063,Yamini Patel,2026-07-27,2026-07-27,AI-read (signed MoU no longer uploaded),0,,2026-07-27,Match
+JAS,1905 - C of Raheja Ridgewood - 400063,Yamini Patel,2026-07-30,2026-08-04,AI-read (signed MoU no longer uploaded),5,,2026-08-06,MISMATCH (+2 days)
+JAS,1403 - Glen Heights of Hiranandani Gardens - 400076 - Part A,Avadhi Jain,2026-08-04,2026-08-04,AI-read,0,,2026-08-18,MISMATCH (+14 days)
+JAS,1403 - Glen Heights of Hiranandani Gardens - 400076 - Part B,Avadhi Jain,2026-08-04,2026-08-04,AI-read,0,,2026-08-18,MISMATCH (+14 days)
+JAS,1301 - E of Rainforest Residence of Kanakia Rainforest - 400059,Alaukik Agarwal,2026-08-07,2026-08-07,AI-read,0,,2026-08-16,MISMATCH (+9 days)
+JAS,1801 - Augusta of Lodha Aurum Grande - 400042,Alaukik Agarwal,2026-08-17,2026-09-12,AI-read,26,,2026-09-12,Match
+JAS,1506 - Jamaica of Jonquille-Jamaica of Nahar's Amrit Shakti - 400072,Alaukik Agarwal,2026-08-29,2026-08-29,AI-read (signed MoU no longer uploaded),0,,2026-09-06,MISMATCH (+8 days)
+JAS,303 - Glen Croft of Hiranandani Gardens - 400076 - Part A,Avadhi Jain,2026-08-29,2026-09-12,AI-read (signed MoU no longer uploaded),14,,2026-09-18,MISMATCH (+6 days)
+JAS,1006 - F of Kanakia Future City of Kanakia Silicon Valley - 400076,Avadhi Jain,2026-08-30,2026-08-31,AI-read (signed MoU no longer uploaded),1,,2026-09-15,MISMATCH (+15 days)
+JAS,1007 - F of Kanakia Future City of Kanakia Silicon Valley - 400076,Avadhi Jain,2026-09-01,2026-08-31,AI-read (signed MoU no longer uploaded),-1,MoU date is before blocking date,2026-09-15,MISMATCH (+15 days)
+JAS,801 - A of Avalon of Hiranandani Gardens - 400076 - Part B,Avadhi Jain,2026-09-06,2026-09-11,Typed,5,,2026-09-11,Match
+JAS,72 - C - Allura of Kalpataru Radiance - 400104,Lloyd Varghese,2026-09-09,,None,,No MoU date,2026-09-21,Sub Units blank
+JAS,201 - R of The Trees - Residential Phase 3 - Origins of Godrej - 400079,Avadhi Jain,2026-09-10,2026-09-10,AI-read (signed MoU no longer uploaded),0,,2026-09-15,MISMATCH (+5 days)
+JAS,1405 - C of Regent Hill of Hiranandani Gardens - 400076,Avadhi Jain,2026-09-11,2026-09-11,Typed,0,,2026-09-26,MISMATCH (+15 days)
+JAS,802 - A of Aspen Park - 400063,Yamini Patel,2026-09-12,2026-09-19,AI-read,7,Typed MoU date is 2026-04-16 but the signed MoU says 2026-09-19,2026-09-19,Match
+JAS,901 - D of Rustomjee Paramount D of Rustomjee Paramount - 400054,Deepshikha Shetty,2026-09-12,2026-09-17,AI-read,5,,2026-09-17,Match
+JAS,502 - A of Oberoi Woods of Oberoi Garden City - 400063,Yamini Patel,2026-09-14,2026-10-20,AI-read,36,,2026-10-20,Match
+JAS,404 - K of The Trees - Residential Phase 2 of Godrej - 400079,Alaukik Agarwal,2026-09-16,2026-09-16,AI-read (signed MoU no longer uploaded),0,,2026-09-23,MISMATCH (+7 days)
+JAS,1402 - 2 of Promenade of The Address - 400086,Alaukik Agarwal,2026-09-17,2026-09-17,AI-read,0,,2026-09-30,MISMATCH (+13 days)
+JAS,309 - D of Regent Hill of Hiranandani Gardens - 400076,Alaukik Agarwal,2026-09-27,2026-09-24,AI-read,-3,MoU date is before blocking date,2026-09-30,MISMATCH (+6 days)
+OND,2103 - 2 of L&T Emerald Isle T2 to T5 of L&T Emerald Isle - 400072,Avadhi Jain,2026-10-12,2026-11-01,Typed,20,,2026-11-03,MISMATCH (+2 days)
+OND,21 - D of Kalpataru Aura Building 3 ABCDE of Kalpataru Aura - 400086,Alaukik Agarwal,2026-10-12,2026-10-12,AI-read,0,,2026-10-15,MISMATCH (+3 days)
+OND,102 - B of Camellia of Nahar's Amrit Shakti - 400072,Avadhi Jain,2026-10-13,2026-10-26,Typed,13,,2026-11-02,MISMATCH (+7 days)
+OND,2106 - D2 of Rustomjee Seasons - 400051,Lloyd Varghese,2026-10-18,2026-10-29,AI-read,11,,2026-10-30,MISMATCH (+1 days)
+OND,902 - C of Exquisite of Oberoi Garden City - 400063,Yamini Patel,2026-10-22,,Unreadable,,MoU uploaded but the date in it is blank,2026-11-16,Sub Units blank
+OND,708 - 15 of L&T Emerald Isle T15 & T 16 of L&T Emerald Isle - 400072,Alaukik Agarwal,2026-10-25,,None,,No MoU date,,Both blank
+OND,1202 - O of The Trees - Residential Phase 2 of Godrej - 400079,Avadhi Jain,2026-10-31,2026-11-08,Typed,8,,2026-11-08,Match
+OND,804 - E of Synchronicity - 400072,Avadhi Jain,2026-10-31,,None,,No MoU date,2026-11-01,Sub Units blank
+OND,1903 - Jamaica of Jonquille-Jamaica of Nahar's Amrit Shakti - 400072,Yamini Patel,2026-11-02,2026-11-10,AI-read,8,,2026-11-10,Match
+OND,404 - B of DB Woods - 400063,Lloyd Varghese,2026-11-05,2026-11-07,AI-read,2,,2026-11-08,MISMATCH (+1 days)
+OND,1601 - F of Kanakia Future City of Kanakia Silicon Valley - 400076,Alaukik Agarwal,2026-11-06,2026-03-06,Typed,,Typed MoU date is 8 months before blocking date,2025-12-17,MISMATCH (-79 days)
+OND,1602 - F of Kanakia Future City of Kanakia Silicon Valley - 400076,Alaukik Agarwal,2026-11-06,,None,,No MoU date,,Both blank
+OND,1601 - E of Highland of Hiranandani Gardens - 400076,Alaukik Agarwal,2026-11-19,,None,,No MoU date,,Both blank
+OND,1302 - A of Raheja Vistas of Raheja Vihar - 400072,Avadhi Jain,2026-11-20,2026-11-30,Typed,10,,2026-12-01,MISMATCH (+1 days)
+OND,301 - Mystique Rose - 400054,Yamini Patel,2026-11-21,,None,,No MoU date,,Both blank
+OND,102 - D of Synchronicity - 400072,Alaukik Agarwal,2026-11-25,,None,,No MoU date,,Both blank
+OND,601 - A of Runwal Elegante Tower A / Elan of Runwal Elegante - 400053,Yamini Patel,2026-11-25,,None,,No MoU date,,Both blank
+OND,201 - B of Satellite Tower - 400063,Yamini Patel,2026-12-05,,None,,No MoU date,,Both blank
